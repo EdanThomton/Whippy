@@ -33,12 +33,12 @@ struct Vec {
         return Vec<T>{ptr, 0};
     }
 
-    public volatile fun push(value: L; T) {
+    public fun push(value: L; T) {
         this.len++;
         this.ptr = c_realloc(this.ptr, T::size * this.len).as_typed<T>();
     }
 
-    public volatile fun pop() -> L; Option<T> {
+    public fun pop() -> L; Option<T> {
         if(this.len == 0) {
             return Option::None;
         }
@@ -48,8 +48,10 @@ struct Vec {
         return Option::Some(popped_value);
     }
 
-    public volatile fun operator delete() {
+    public fun operator delete() {
         c_dealloc(this.ptr);
+        this.ptr = Ptr::nullptr;
+        this.len = 0;
     }
 }
 
@@ -72,6 +74,8 @@ fun main() {
 
     val e = 123.4m/s^2;
 }
+
+intrinsic trait Copy;
 
 ";
 
