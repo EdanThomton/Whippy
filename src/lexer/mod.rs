@@ -304,7 +304,7 @@ impl<'a> Lexer<'a> {
                         },
                         '^' => match n0 {
                             InitialTokenKind::SingleToken('=') => {skip = 1; Symbol::CaretAssign}
-                            _ => Symbol::Rem
+                            _ => Symbol::Caret
                         },
                         '&' => match (n0, n1) {
                             (InitialTokenKind::SingleToken('='), _) => {skip = 1; Symbol::AndAssign}

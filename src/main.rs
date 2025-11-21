@@ -69,6 +69,8 @@ fun main() {
         is capital -> print(\"capital letter\");
          _  -> print(\"idk\");
     }
+
+    val e = 123.4m/s^2;
 }
 
 ";
@@ -80,7 +82,7 @@ fn main() {
 
     println!("");
     for tok in output {
-        print!("{:?}, ", tok);
+        print!("{:?} ", tok);
     
     }
     println!("");
