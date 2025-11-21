@@ -86,13 +86,4 @@ fn main() {
     println!("");
     println!("");
 
-/*
-    let mut cursor = Cursor::new(TEST);
-    println!("{}", cursor.next());
-    println!("{}", cursor.next());
-    println!("{}", cursor.next());
-    println!("{}", cursor.next());
-    println!("{}", cursor.next());
-    println!("{}", cursor.next());
-*/
 }
