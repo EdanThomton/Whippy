@@ -24,6 +24,7 @@ pub enum Keyword {
     VAL,
     VAR,
 
+    HAS,
     IS,
     GENERIC,
     USING,
@@ -78,6 +79,7 @@ impl Keyword {
             "val" => Keyword::VAL,
             "var" => Keyword::VAR,
 
+            "has" => Keyword::HAS,
             "is" => Keyword::IS,
             "generic" => Keyword::GENERIC,
             "using" => Keyword::USING,
@@ -122,6 +124,7 @@ impl fmt::Display for Keyword {
             Keyword::OPERATOR => "operator",
             Keyword::PUBLIC => "public",
             Keyword::STATIC => "static",
+
             Keyword::CONCEPT => "concept",
             Keyword::ENUM => "enum",
             Keyword::FUN => "fun",
@@ -131,10 +134,13 @@ impl fmt::Display for Keyword {
             Keyword::TYPE => "type",
             Keyword::VAL => "val",
             Keyword::VAR => "var",
+
+            Keyword::HAS => "has",
             Keyword::IS => "is",
             Keyword::GENERIC => "generic",
             Keyword::USING => "using",
             Keyword::WHERE => "where",
+
             Keyword::AWAIT => "await",
             Keyword::BREAK => "break",
             Keyword::CONTINUE => "continue",
@@ -147,11 +153,14 @@ impl fmt::Display for Keyword {
             Keyword::RETURN => "return",
             Keyword::WHILE => "while",
             Keyword::YIELD => "yield",
+
             Keyword::FALSE => "false",
             Keyword::GLOBAL => "global",
             Keyword::THIS => "this",
             Keyword::TRUE => "true",
+
             Keyword::SYMBOL => "symbol",
+            
             Keyword::NOTAKEYWORD => "NOTAKEYWORD",
         })
     }

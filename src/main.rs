@@ -66,10 +66,10 @@ fun main() {
         'a' -> print(\"a\");
         'b' -> print(\"b\");
         'c' -> print(\"c\");
-        'd' | 'e' | 'f' -> print(\"def???\");
+        'd' || 'e' || 'f' -> print(\"def???\");
         '0'..'9' -> print(\"numerical\");
         is capital -> print(\"capital letter\");
-         _  -> print(\"idk\");
+        _  -> print(\"idk\");
     }
 
     val e = 123.4m/s^2;
